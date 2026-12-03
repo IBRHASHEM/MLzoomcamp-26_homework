@@ -1,0 +1,16 @@
+
+
+إجابة Q1
+output
+
+
+إجابة Q2:
+200 × 200
+
+
+
+
+
+Q3 – First Red Channel Value
+-1.056
+Rounded to 3 decimal places
