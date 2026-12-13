@@ -1,8 +1,40 @@
+
+# Local AI models and environments
 .zoomLM/
 zoomLM/
+
+# Python cache
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+# All Python virtual environments
+**/.venv*/
+**/venv*/
+# Python virtual environments (any directory level)
+.venv/
+.venv*/
+.VENV/
+.VENV*/
+venv/
+venv*/
+
+# Data and media files
 *.csv
 *.mp4
+
+# Keep the manipulated Midterm dataset
 !07-Midterm/stroke-prediction/healthcare-dataset-stroke-data_manipulated.csv
+
+# Local development tools
+/tools/
+
+# Local Python virtual environments
+.venv-hw08/
+
+# Python virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+virtualenv/
